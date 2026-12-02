@@ -1,0 +1,6 @@
+{
+  "name": "Yuk, Jelajah IPAS!",
+  "description": "Aplikasi Modul Ajar interaktif IPAS Kelas 3 SD/MI bertema Alam dan Lingkungan dengan materi pembelajaran, aktivitas LKPD, glosarium, dan kuis petualangan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
